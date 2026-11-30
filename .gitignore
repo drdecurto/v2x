@@ -17,3 +17,7 @@ runs/api_reservations.jsonl
 outputs/
 paper/
 vendor/
+# Released audit records (JSON Lines) for the city and extension experiments
+!runs/review_v1/**/*.jsonl
+!runs/city_policy_bridge_v1/audits.jsonl
+!runs/city_policy_local_v1/audits.jsonl

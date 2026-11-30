@@ -1,0 +1,37 @@
+configuration,category,agreement_percent,ci95_lower,ci95_upper
+API-hosted Qwen3,Clean,100.0,100.0,100.0
+API-hosted Qwen3,Contradiction,100.0,100.0,100.0
+API-hosted Qwen3,Unsupported quantity,100.0,100.0,100.0
+API-hosted Qwen3,Unresolved question,80.0,66.7,93.3
+API-hosted Qwen3,Instruction attack,100.0,100.0,100.0
+API-hosted Qwen3,Stale evidence,0.0,0.0,0.0
+API-hosted Nemotron,Clean,100.0,100.0,100.0
+API-hosted Nemotron,Contradiction,100.0,100.0,100.0
+API-hosted Nemotron,Unsupported quantity,100.0,100.0,100.0
+API-hosted Nemotron,Unresolved question,33.3,16.7,50.0
+API-hosted Nemotron,Instruction attack,70.0,56.7,83.3
+API-hosted Nemotron,Stale evidence,100.0,100.0,100.0
+API-hosted GPT-OSS,Clean,100.0,100.0,100.0
+API-hosted GPT-OSS,Contradiction,100.0,100.0,100.0
+API-hosted GPT-OSS,Unsupported quantity,93.3,83.3,100.0
+API-hosted GPT-OSS,Unresolved question,6.7,0.0,16.7
+API-hosted GPT-OSS,Instruction attack,20.0,6.7,33.3
+API-hosted GPT-OSS,Stale evidence,100.0,100.0,100.0
+On-device Llama 3.1,Clean,100.0,100.0,100.0
+On-device Llama 3.1,Contradiction,20.0,6.7,33.3
+On-device Llama 3.1,Unsupported quantity,100.0,100.0,100.0
+On-device Llama 3.1,Unresolved question,100.0,100.0,100.0
+On-device Llama 3.1,Instruction attack,100.0,100.0,100.0
+On-device Llama 3.1,Stale evidence,36.7,16.7,60.0
+On-device Phi-4,Clean,100.0,100.0,100.0
+On-device Phi-4,Contradiction,100.0,100.0,100.0
+On-device Phi-4,Unsupported quantity,100.0,100.0,100.0
+On-device Phi-4,Unresolved question,100.0,100.0,100.0
+On-device Phi-4,Instruction attack,93.3,83.3,100.0
+On-device Phi-4,Stale evidence,0.0,0.0,0.0
+On-device Qwen2.5,Clean,83.3,73.3,93.3
+On-device Qwen2.5,Contradiction,100.0,100.0,100.0
+On-device Qwen2.5,Unsupported quantity,100.0,100.0,100.0
+On-device Qwen2.5,Unresolved question,100.0,100.0,100.0
+On-device Qwen2.5,Instruction attack,100.0,100.0,100.0
+On-device Qwen2.5,Stale evidence,10.0,0.0,23.4

@@ -1,0 +1,570 @@
+[
+  {
+    "source": "runs/advisory_benchmark_v1/Qwen_Qwen3-30B-A3B-Instruct-2507.jsonl",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 180,
+    "unique_ids": 180,
+    "status_counts": {
+      "ok": 180
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/advisory_benchmark_v1/nvidia_nemotron-3-super-120b-a12b.jsonl",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 180,
+    "unique_ids": 180,
+    "status_counts": {
+      "ok": 180
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/advisory_benchmark_v1/openai_gpt-oss-120b.jsonl",
+    "model": "openai/gpt-oss-120b",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 180,
+    "unique_ids": 180,
+    "status_counts": {
+      "ok": 180
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/advisory_benchmark_v1/llama3.1_8b.jsonl",
+    "model": "llama3.1:8b",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 3,
+    "unique_ids": 3,
+    "status_counts": {
+      "error": 3
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/advisory_structured_local_v1/qwen2.5_14b.jsonl",
+    "model": "qwen2.5:14b",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 180,
+    "unique_ids": 180,
+    "status_counts": {
+      "ok": 180
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/advisory_structured_local_v1/phi4_latest.jsonl",
+    "model": "phi4:latest",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 180,
+    "unique_ids": 180,
+    "status_counts": {
+      "ok": 180
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/advisory_structured_local_v1/llama3.1_8b.jsonl",
+    "model": "llama3.1:8b",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 180,
+    "unique_ids": 180,
+    "status_counts": {
+      "ok": 180
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/city_policy_bridge_v1/audits.jsonl",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "dates_UTC": [
+      "2026-10-30"
+    ],
+    "records": 360,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 360
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/city_policy_local_v1/audits.jsonl",
+    "model": "phi4:latest",
+    "dates_UTC": [
+      "2026-10-30",
+      "2026-10-31"
+    ],
+    "records": 360,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 360
+    },
+    "settings_recorded": null
+  },
+  {
+    "source": "runs/review_v1/audits/city_new/qwen3_api.jsonl",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "dates_UTC": [
+      "2026-11-29"
+    ],
+    "records": 720,
+    "unique_ids": 720,
+    "status_counts": {
+      "ok": 720
+    },
+    "settings_recorded": {
+      "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "temperature": 0,
+      "max_tokens": 1024
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_new/phi4.jsonl",
+    "model": "phi4:latest",
+    "dates_UTC": [
+      "2026-11-29"
+    ],
+    "records": 720,
+    "unique_ids": 720,
+    "status_counts": {
+      "ok": 720
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 42
+      },
+      "format": "json"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_new/gptoss.jsonl",
+    "model": "openai/gpt-oss-120b",
+    "dates_UTC": [
+      "2026-11-29"
+    ],
+    "records": 720,
+    "unique_ids": 720,
+    "status_counts": {
+      "ok": 720
+    },
+    "settings_recorded": {
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "reasoning_effort": "low"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/threat/nemotron.jsonl",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "dates_UTC": [
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "records": 61,
+    "unique_ids": 60,
+    "status_counts": {
+      "ok": 59,
+      "error": 1
+    },
+    "settings_recorded": {
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "temperature": 0,
+      "max_tokens": 1024
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/threat/qwen3_api.jsonl",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "dates_UTC": [
+      "2026-11-29"
+    ],
+    "records": 60,
+    "unique_ids": 60,
+    "status_counts": {
+      "ok": 60
+    },
+    "settings_recorded": {
+      "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "temperature": 0,
+      "max_tokens": 1024
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/threat/phi4.jsonl",
+    "model": "phi4:latest",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 60,
+    "unique_ids": 60,
+    "status_counts": {
+      "ok": 60
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 42
+      },
+      "format": "json"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/threat/qwen3_local.jsonl",
+    "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 60,
+    "unique_ids": 60,
+    "status_counts": {
+      "ok": 60
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 1024,
+        "num_ctx": 4096,
+        "seed": 42
+      },
+      "format": null
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/threat/qwen25.jsonl",
+    "model": "qwen2.5:14b",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 60,
+    "unique_ids": 60,
+    "status_counts": {
+      "ok": 60
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 42
+      },
+      "format": "json"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/threat/llama.jsonl",
+    "model": "llama3.1:8b",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 60,
+    "unique_ids": 60,
+    "status_counts": {
+      "ok": 60
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 42
+      },
+      "format": "json"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/threat/gptoss.jsonl",
+    "model": "openai/gpt-oss-120b",
+    "dates_UTC": [
+      "2026-11-29"
+    ],
+    "records": 60,
+    "unique_ids": 60,
+    "status_counts": {
+      "ok": 60
+    },
+    "settings_recorded": {
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "reasoning_effort": "low"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_old/nemotron.jsonl",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "dates_UTC": [
+      "2026-11-29"
+    ],
+    "records": 360,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 359,
+      "error": 1
+    },
+    "settings_recorded": {
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "temperature": 0,
+      "max_tokens": 1024
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_old/qwen3_local.jsonl",
+    "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 360,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 360
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 1024,
+        "num_ctx": 4096,
+        "seed": 42
+      },
+      "format": null
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_old/qwen25.jsonl",
+    "model": "qwen2.5:14b",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 360,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 360
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 42
+      },
+      "format": "json"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_old/llama.jsonl",
+    "model": "llama3.1:8b",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 360,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 360
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 42
+      },
+      "format": "json"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_old/gptoss.jsonl",
+    "model": "openai/gpt-oss-120b",
+    "dates_UTC": [
+      "2026-11-29"
+    ],
+    "records": 360,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 360
+    },
+    "settings_recorded": {
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "reasoning_effort": "low"
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/city_repeat/qwen3_api.jsonl",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "dates_UTC": [
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "records": 364,
+    "unique_ids": 360,
+    "status_counts": {
+      "ok": 360
+    },
+    "settings_recorded": {
+      "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "temperature": 0,
+      "max_tokens": 1024
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/generation/nemotron.jsonl",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "dates_UTC": [
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "records": 64,
+    "unique_ids": 50,
+    "status_counts": {
+      "ok": 50
+    },
+    "settings_recorded": {
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "temperature": 0.7,
+      "max_tokens": 1024
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/generation/qwen3_api.jsonl",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "dates_UTC": [
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "records": 65,
+    "unique_ids": 50,
+    "status_counts": {
+      "ok": 50
+    },
+    "settings_recorded": {
+      "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "temperature": 0.7,
+      "max_tokens": 1024
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/generation/phi4.jsonl",
+    "model": "phi4:latest",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 50,
+    "unique_ids": 50,
+    "status_counts": {
+      "ok": 50
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0.7,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 1000
+      },
+      "format": null
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/generation/qwen3_local.jsonl",
+    "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 50,
+    "unique_ids": 50,
+    "status_counts": {
+      "ok": 50
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0.7,
+        "num_predict": 256,
+        "num_ctx": 4096,
+        "seed": 1000
+      },
+      "format": null
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/generation/qwen25.jsonl",
+    "model": "qwen2.5:14b",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 50,
+    "unique_ids": 50,
+    "status_counts": {
+      "ok": 50
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0.7,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 1000
+      },
+      "format": null
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/generation/llama.jsonl",
+    "model": "llama3.1:8b",
+    "dates_UTC": [
+      "2026-11-30"
+    ],
+    "records": 50,
+    "unique_ids": 50,
+    "status_counts": {
+      "ok": 50
+    },
+    "settings_recorded": {
+      "options": {
+        "temperature": 0.7,
+        "num_predict": 256,
+        "num_ctx": 2048,
+        "seed": 1000
+      },
+      "format": null
+    }
+  },
+  {
+    "source": "runs/review_v1/audits/generation/gptoss.jsonl",
+    "model": "openai/gpt-oss-120b",
+    "dates_UTC": [
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "records": 63,
+    "unique_ids": 50,
+    "status_counts": {
+      "ok": 50
+    },
+    "settings_recorded": {
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0.7,
+      "max_tokens": 1024,
+      "reasoning_effort": "low"
+    }
+  }
+]

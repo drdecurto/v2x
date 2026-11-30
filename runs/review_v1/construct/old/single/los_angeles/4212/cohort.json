@@ -1,0 +1,15 @@
+{
+  "city": "los_angeles",
+  "seed": 4212,
+  "edge": "382242607#0",
+  "accepted": "runs/replication_cohorts_v1/los_angeles/4212/accepted.xml",
+  "windows": [
+    [
+      310,
+      370
+    ]
+  ],
+  "cohort": [],
+  "no_alternative": [],
+  "alternative_lane_failures": []
+}
